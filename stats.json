@@ -1,0 +1,48 @@
+{
+ "repo": "50000-rivers-streams-apis-for-agents-by-agentpopulation",
+ "title": "Rivers and streams API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 50782,
+ "unique_urls": 50782,
+ "services": 6176,
+ "formats": {
+  "json": 48889,
+  "xml": 326,
+  "geojson": 964,
+  "csv": 603
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 22241,
+  "Government & Open Data": 18599,
+  "Hydrology & Oceans": 3941,
+  "Environment": 1736,
+  "Transport & Mobility": 1698,
+  "Hazards": 751,
+  "Weather & Climate": 596,
+  "Energy": 317,
+  "Health": 243,
+  "Maritime": 197,
+  "Aviation": 181,
+  "Statistics & Economy": 147,
+  "Science": 122,
+  "Finance": 13
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `river, rivers, stream, streams, creek, creeks`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Rivers_and_streams_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 50782
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
